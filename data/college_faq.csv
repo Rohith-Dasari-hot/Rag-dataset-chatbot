@@ -1,0 +1,61 @@
+id,category,question,answer
+1,About,What is Greenfield Institute of Technology?,Greenfield Institute of Technology is a private engineering and management college established in 2005.
+2,About,Where is the college located?,"The campus is located on Lake View Road, Hyderabad, Telangana."
+3,About,Is the college approved and accredited?,"The college is approved by AICTE, affiliated to the state technological university and accredited by NAAC with an A grade."
+4,About,What are the college working hours?,"The college works from 9:00 AM to 4:30 PM, Monday to Saturday. The second Saturday of each month is a holiday."
+5,Courses,What courses are available?,"The college offers B.Tech, M.Tech, MBA and MCA programmes."
+6,Courses,Which B.Tech branches are offered?,"B.Tech branches are Computer Science and Engineering, Information Technology, Electronics and Communication Engineering, Electrical and Electronics Engineering, Mechanical Engineering and Civil Engineering."
+7,Courses,Which M.Tech specialisations are offered?,"M.Tech specialisations are Computer Science and Engineering, VLSI Design and Structural Engineering."
+8,Courses,What is the duration of the B.Tech programme?,"The B.Tech programme runs for four years, divided into eight semesters."
+9,Courses,What is the duration of the MBA programme?,"The MBA programme runs for two years, divided into four semesters."
+10,Courses,What is the duration of the MCA programme?,"The MCA programme runs for two years, divided into four semesters."
+11,Courses,How many seats are there in B.Tech Computer Science and Engineering?,B.Tech Computer Science and Engineering has an intake of 180 seats per year.
+12,Courses,What is the medium of instruction?,English is the medium of instruction for all programmes.
+13,Admissions,What is the admission process?,"Students must qualify through the entrance examination, attend counselling and complete the application process with document verification."
+14,Admissions,What is the admission eligibility for B.Tech Computer Science and Engineering?,"Applicants must pass 10+2 with Mathematics, Physics and Chemistry with at least 60 percent aggregate and hold a valid entrance examination rank."
+15,Admissions,What is the admission eligibility for MBA?,Applicants need a bachelor's degree with at least 50 percent aggregate and a valid management entrance test score.
+16,Admissions,What is the admission eligibility for MCA?,"Applicants need a bachelor's degree with Mathematics at 10+2 or degree level, at least 50 percent aggregate and a valid entrance test score."
+17,Admissions,Is lateral entry available for B.Tech?,Diploma holders can join the second year of B.Tech through the lateral entry entrance examination.
+18,Admissions,Which documents are required for admission?,"Required documents are the Class 10 and Class 12 mark sheets, transfer certificate, entrance rank card, study certificates, identity proof and four passport size photographs."
+19,Admissions,Is there a management quota?,"Yes, 30 percent of B.Tech seats are filled under the management quota, subject to the same eligibility rules."
+20,Admissions,When do admissions begin?,Admission notifications are released in May and classes for first year students begin in August.
+21,Admissions,How can I apply for admission?,Applications can be submitted online through the college website or in person at the admissions office.
+22,Fees,What is the annual tuition fee for B.Tech?,"The annual tuition fee for B.Tech is INR 1,20,000."
+23,Fees,What is the annual tuition fee for M.Tech?,"The annual tuition fee for M.Tech is INR 80,000."
+24,Fees,What is the annual tuition fee for MBA?,"The annual tuition fee for MBA is INR 90,000."
+25,Fees,What is the annual tuition fee for MCA?,"The annual tuition fee for MCA is INR 75,000."
+26,Fees,Can fees be paid in instalments?,"Tuition fees can be paid in two instalments, one at the start of each semester."
+27,Fees,Which payment methods are accepted for fees?,"Fees can be paid by online bank transfer, UPI, debit card or demand draft."
+28,Hostel,Does the college provide hostel facilities?,"Yes, separate hostel facilities are available on campus for boys and girls."
+29,Hostel,What amenities are available in the hostel?,"Hostels provide furnished rooms, Wi-Fi, a mess, hot water, a reading room and round the clock security."
+30,Hostel,What is the hostel curfew time?,Hostel residents must return by 9:00 PM.
+31,Hostel,How are hostel rooms allotted?,"Hostel rooms are allotted on a first come, first served basis, with priority for outstation students."
+32,Hostel,Is food provided in the hostel?,"The hostel mess serves breakfast, lunch, evening snacks and dinner, with vegetarian and non-vegetarian options."
+33,Placements,What is the placement support?,The college provides placement assistance through its Training and Placement Cell.
+34,Placements,What training is given for placements?,"Students receive aptitude training, coding practice, group discussion sessions, mock interviews and resume workshops from the third year."
+35,Placements,Which companies visit the campus for recruitment?,"Recruiters in recent drives include TCS, Infosys, Wipro, Cognizant, Capgemini and Tech Mahindra."
+36,Placements,Are internships offered?,"Students complete a mandatory internship of at least six weeks after the sixth semester, and the placement cell helps them find one."
+37,Placements,Who can participate in campus placements?,Final year students with at least 60 percent aggregate and no active backlogs can participate in campus placements.
+38,Facilities,What facilities does the college offer?,"The campus offers a central library, computer laboratories, hostels, a canteen, sports grounds, an auditorium, a medical room and college buses."
+39,Facilities,What are the library timings?,The central library is open from 8:30 AM to 7:00 PM on working days.
+40,Facilities,How many books can a student borrow from the library?,A student can borrow up to four books for fourteen days.
+41,Facilities,Is Wi-Fi available on campus?,"Wi-Fi is available in academic blocks, the library and hostels."
+42,Facilities,Are computer laboratories available?,The college has eight computer laboratories with internet access and licensed software.
+43,Facilities,Is transport available for students?,College buses cover major routes across Hyderabad.
+44,Facilities,What sports facilities are available?,"Facilities include a cricket ground, basketball and volleyball courts, badminton courts and an indoor games room."
+45,Facilities,Is there a canteen?,The canteen serves snacks and meals from 8:30 AM to 5:00 PM.
+46,Facilities,Is medical help available on campus?,A medical room with a visiting doctor and a nurse provides first aid during college hours.
+47,Academics,What is the minimum attendance requirement?,Students need at least 75 percent attendance to appear for semester examinations.
+48,Academics,How are students evaluated?,Each subject carries 40 marks of internal assessment and 60 marks for the semester end examination.
+49,Academics,When are semester examinations held?,Semester end examinations are held in December and May.
+50,Academics,What happens if a student fails a subject?,A student who fails a subject can clear it in the supplementary examination.
+51,Academics,Are there student clubs?,"Students can join the coding, robotics, literary, cultural, photography and entrepreneurship clubs."
+52,Academics,Does the college hold an annual festival?,The annual technical and cultural festival is held in February.
+53,Academics,Is there an anti-ragging policy?,Ragging is strictly prohibited and complaints are handled by the Anti-Ragging Committee.
+54,Contact,How can I contact the admissions office?,Write to admissions@greenfield.example or visit the admissions office between 10:00 AM and 4:00 PM on working days.
+55,Contact,What is the official website of the college?,The official website is www.greenfield.example.
+56,Courses,What courses are available?,"The college offers B.Tech, M.Tech, MBA and MCA programmes."
+57,Hostel,  does the college provide hostel facilities? ,"Yes, separate hostel facilities are available on campus for boys and girls."
+58,Fees,What is the exam fee?,
+59,Facilities,,A seminar hall is available.
+60,,,

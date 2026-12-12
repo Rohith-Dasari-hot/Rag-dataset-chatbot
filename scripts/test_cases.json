@@ -1,0 +1,16 @@
+[
+ {"type":"Factual","question":"What courses are available?","record":"What courses are available?","must_include":["B.Tech","MBA","MCA"]},
+ {"type":"Factual","question":"What is the admission process?","record":"What is the admission process?","must_include":["entrance"]},
+ {"type":"Factual","question":"Does the college provide hostel facilities?","record":"Does the college provide hostel facilities?","must_include":["hostel"]},
+ {"type":"Factual","question":"What is the annual tuition fee for B.Tech?","record":"What is the annual tuition fee for B.Tech?","must_include":["1,20,000"]},
+ {"type":"Factual","question":"What is the admission eligibility for Computer Science?","record":"What is the admission eligibility for B.Tech Computer Science and Engineering?","must_include":["60"]},
+ {"type":"Paraphrased","question":"Which programs can students study?","record":"What courses are available?","must_include":["B.Tech","MBA"]},
+ {"type":"Paraphrased","question":"Does the institution help students find jobs?","record":"What is the placement support?","must_include":["placement"]},
+ {"type":"Paraphrased","question":"Explain the admission procedure.","record":"What is the admission process?","must_include":["entrance"]},
+ {"type":"Paraphrased","question":"What facilities does the college offer?","record":"What facilities does the college offer?","must_include":["library","hostel"]},
+ {"type":"Out of dataset","question":"What is the weather today?","record":null},
+ {"type":"Out of dataset","question":"Who won the last cricket world cup?","record":null},
+ {"type":"Out of dataset","question":"Does the college offer international student scholarships?","record":null},
+ {"type":"Out of dataset","question":"What is the hostel fee for international students?","record":null},
+ {"type":"Out of dataset","question":"What is the capital of France?","record":null}
+]
